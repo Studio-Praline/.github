@@ -28,13 +28,12 @@ TypeScript, React and React Native (Expo) for interfaces, PostgreSQL with Supaba
 - **[Coea](https://praline.studio/projects/coea)**: a platform for nonprofits, with public website, contacts, donations, events and newsletter in one place. ([coea.io](https://coea.io/))
 - **[IA Formation](https://praline.studio/projects/ia-formation)**: a course platform for learning to use AI by practising, in French, English and Spanish.
 
-Leeva, Coea and IA Formation are also companies founded by Thomas Sebbane: the studio designed them and keeps building them. The studio also works with several other clients.
+The studio designed these three products and keeps building them. It also works with several other clients.
 
 ## At a glance
 
 | | |
 | --- | --- |
-| Founder | Thomas Sebbane |
 | Based in | Montreal, Quebec, Canada |
 | Services | Custom software · AI automation · Training |
 | Working languages | English, French, Spanish, Hebrew |
